@@ -20,6 +20,12 @@ export default function Navbar() {
             <Link href="/profile" className="text-white hover:text-gray-200 px-3 py-2 rounded-md text-sm font-medium transition duration-300 ease-in-out transform hover:scale-105">
               Profile
             </Link>
+            <Link href="/signup" className="rounded-full border border-white/20 px-3 py-2 text-sm font-medium text-white transition hover:bg-white/10 hover:text-white">
+              Sign up
+            </Link>
+            <Link href="/login" className="rounded-full bg-white/10 px-3 py-2 text-sm font-medium text-white transition hover:bg-white/20">
+              Admin Login
+            </Link>
           </div>
           <div className="md:hidden flex items-center">
             <button className="text-white hover:text-gray-200 focus:outline-none focus:text-gray-200">
